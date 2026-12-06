@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "vue": "^3.5.35",
-    "axios": "^1.15.2",
+    "axios": "^1.21.1",
     "vue-router": "^5.0.6",
     "vue3-easy-data-table": "^1.5.47"
   },
